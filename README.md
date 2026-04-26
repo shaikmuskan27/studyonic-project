@@ -1,7 +1,5 @@
 # Studyonic - A Distributed Cloud-Native Ed-Tech Platform
 
-**Live Demo:** https://studyonic.site/
-
 **Studyonic** is a full-stack, production-grade educational technology platform architected from the ground up as a scalable, resilient, and event-driven distributed system. It is engineered with a modern microservice architecture, demonstrating best practices in system design, DevOps, and cloud-native deployment.
 
 ---
@@ -137,4 +135,4 @@ Key highlights:
 - Secure and performant design with JWT authentication, Redis caching, and rate limiting.
 - Proper handling of cross-service references using API composition, avoiding tight coupling between services.
 
-For any questions or feedback, please reach out via GitHub Issues or email: abhijeetgupta989@gmail.com.
+
